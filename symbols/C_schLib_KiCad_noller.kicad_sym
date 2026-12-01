@@ -1993,7 +1993,171 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "22p_0805"
+	(symbol "1u_25V_0603"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 2.54 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u_25V_0603"
+			(at -5.08 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "C_pcbLib_KiCad_noller:C_0603"
+			(at -0.3048 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, 1uF"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value_" "1u, 25V"
+			(at 3.81 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor 1u"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "1u_25V_0603_1_1"
+			(polyline
+				(pts
+					(xy -1.524 0.508) (xy 1.524 0.508)
+				)
+				(stroke
+					(width 0.3048)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 -0.508) (xy 1.524 -0.508)
+				)
+				(stroke
+					(width 0.3302)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.032)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "22p_50V_0603"
 		(pin_numbers
 			(hide yes)
 		)
@@ -2016,7 +2180,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22p_0805"
+		(property "Value" "22p_50V_0603"
 			(at -5.08 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2028,7 +2192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "C_pcbLib_KiCad_noller:C_0805"
+		(property "Footprint" "C_pcbLib_KiCad_noller:C_0603"
 			(at -0.3048 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2061,7 +2225,7 @@
 				)
 			)
 		)
-		(property "Value_" "22p"
+		(property "Value_" "22p, 50V"
 			(at 3.81 -0.635 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2093,7 +2257,7 @@
 				)
 			)
 		)
-		(symbol "22p_0805_1_1"
+		(symbol "22p_50V_0603_1_1"
 			(polyline
 				(pts
 					(xy -1.524 0.508) (xy 1.524 0.508)

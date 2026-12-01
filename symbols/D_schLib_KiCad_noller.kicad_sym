@@ -5166,7 +5166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn-reichelt.de/documents/datenblatt/A500/LG_R971_GER_ENG_TDS.pdf"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)

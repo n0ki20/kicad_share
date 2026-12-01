@@ -1,0 +1,259 @@
+(footprint "Crystal_HC49-4H_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Crystal THT HC-49-4H")
+	(tags "THT crystalHC-49-4H")
+	(property "Reference" "REF**"
+		(at 2.44 -3.525 0)
+		(layer "F.SilkS")
+		(uuid "2a335844-9634-4a79-822d-10072631e9a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal_HC49-4H_Vertical"
+		(at 2.44 3.525 0)
+		(layer "F.Fab")
+		(uuid "d473468d-6ce8-4a73-b381-4472f9668b71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "256f7e88-70ad-450f-a132-56955ae3dcd5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c102db9f-56ff-4ef4-81c5-1e0339f24dd5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.76 -2.525)
+		(end 5.64 -2.525)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "75761fbf-4d2e-4dec-a545-00f8efbee373")
+	)
+	(fp_line
+		(start -0.76 2.525)
+		(end 5.64 2.525)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1b7e664-8ced-479a-a05d-854c691aac2d")
+	)
+	(fp_arc
+		(start -0.76 2.525)
+		(mid -3.285 0)
+		(end -0.76 -2.525)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5123856-e2b6-41a8-9d8b-3b7af947fbdd")
+	)
+	(fp_arc
+		(start 5.64 -2.525)
+		(mid 8.165 0)
+		(end 5.64 2.525)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a203f734-1ae1-470f-b8d4-648c2fc8879b")
+	)
+	(fp_line
+		(start -3.6 -2.8)
+		(end -3.6 2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "840a2233-eaee-491a-abb7-79def3862988")
+	)
+	(fp_line
+		(start -3.6 2.8)
+		(end 8.5 2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "13b024e9-e3ac-44a6-83e4-7c591cb988ef")
+	)
+	(fp_line
+		(start 8.5 -2.8)
+		(end -3.6 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "affee63e-a765-446c-911a-933526a25d53")
+	)
+	(fp_line
+		(start 8.5 2.8)
+		(end 8.5 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ddcb2907-008e-45a3-a3f0-8d585ccdcf3f")
+	)
+	(fp_line
+		(start -0.76 -2.325)
+		(end 5.64 -2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e5788f4a-8d86-4541-8dfd-3458edcdd015")
+	)
+	(fp_line
+		(start -0.76 2.325)
+		(end 5.64 2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7b676985-dc71-4095-af89-ff7b5187bdbb")
+	)
+	(fp_line
+		(start -0.56 -2)
+		(end 5.44 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fec385c7-aba4-4d96-8de4-94afe7a46b87")
+	)
+	(fp_line
+		(start -0.56 2)
+		(end 5.44 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7841abbb-db38-460f-8030-5fe98860c550")
+	)
+	(fp_arc
+		(start -0.76 2.325)
+		(mid -3.085 0)
+		(end -0.76 -2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f497bd3-a3a5-44ae-b7b2-d8891de608a2")
+	)
+	(fp_arc
+		(start -0.56 2)
+		(mid -2.56 0)
+		(end -0.56 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eb073b86-a27c-4456-b160-c95b66abf410")
+	)
+	(fp_arc
+		(start 5.44 -2)
+		(mid 7.44 0)
+		(end 5.44 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fc880a4a-87c3-4c92-9b9d-c2f71937501d")
+	)
+	(fp_arc
+		(start 5.64 -2.325)
+		(mid 7.965 0)
+		(end 5.64 2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "25f86144-c030-495a-8a0a-7106bae5db59")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.44 0 0)
+		(layer "F.Fab")
+		(uuid "0af3d556-0f98-4e4f-ab23-e17daf13d5a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1af4ad1e-6a86-42c1-a69b-18c6c431f737")
+	)
+	(pad "2" thru_hole circle
+		(at 4.88 0)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2d7afe3f-6841-44ee-b0c4-ad0e21bee865")
+	)
+	(embedded_fonts no)
+	(model "${KICAD6_3DMODEL_DIR}/Crystal.3dshapes/Crystal_HC49-4H_Vertical.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
