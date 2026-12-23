@@ -10028,7 +10028,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "RaspberryPi_Pico"
+	(symbol "RaspberryPi_Pico_DebugPins"
 		(pin_names
 			(offset 0.762)
 		)
@@ -10059,7 +10059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module_RaspberryPi_Pico:RaspberryPi_Pico_Common"
+		(property "Footprint" "V_pcbLib_KiCad_noller:RaspberryPi_Pico"
 			(at 0 -49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10081,7 +10081,7 @@
 				)
 			)
 		)
-		(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash"
+		(property "Description" ""
 			(at 0 -54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10092,7 +10092,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Raspberry Pi Pico microcontroller module RP2040 M0+ usb"
+		(property "Manufacturer" "Raspberry Pi"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10103,7 +10103,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "RaspberryPi?Pico?Common* RaspberryPi?Pico?Original*"
+		(property "Manufacturer ID" "RASPBERRY PI PICO"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10114,10 +10114,54 @@
 				)
 			)
 		)
-		(symbol "RaspberryPi_Pico_0_1"
+		(property "Supplier" "Reichelt"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier ID" "RASP PI PICO"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Raspberry Pi Pico microcontroller module RP2040 M0+ usb swd debug"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "RaspberryPi?Pico?Original?SMD*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RaspberryPi_Pico_DebugPins_0_1"
 			(rectangle
-				(start -19.05 36.83)
-				(end 19.05 -34.29)
+				(start -19.05 33.02)
+				(end 19.05 -38.1)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -10128,7 +10172,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 36.83) (xy 1.27 36.195) (xy 1.27 34.29) (xy 1.905 34.29)
+					(xy 0 34.29) (xy 1.27 33.655) (xy 1.27 31.75) (xy 1.905 31.75)
 				)
 				(stroke
 					(width 0)
@@ -10140,7 +10184,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -34.29) (xy 1.27 -33.655) (xy 1.27 -21.59) (xy 18.415 -21.59) (xy 19.05 -20.32)
+					(xy 1.651 32.766) (xy 1.651 33.02) (xy 1.905 33.02) (xy 1.905 30.48) (xy 2.159 30.48) (xy 2.159 30.734)
 				)
 				(stroke
 					(width 0)
@@ -10152,7 +10196,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.651 35.306) (xy 1.651 35.56) (xy 1.905 35.56) (xy 1.905 33.02) (xy 2.159 33.02) (xy 2.159 33.274)
+					(xy 1.905 31.75) (xy 3.175 33.02) (xy 3.175 30.48) (xy 1.905 31.75)
 				)
 				(stroke
 					(width 0)
@@ -10164,19 +10208,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.905 34.29) (xy 3.175 35.56) (xy 3.175 33.02) (xy 1.905 34.29)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 36.83) (xy 3.81 36.195) (xy 3.81 34.29) (xy 3.175 34.29)
+					(xy 5.08 34.29) (xy 3.81 33.655) (xy 3.81 31.75) (xy 3.175 31.75)
 				)
 				(stroke
 					(width 0)
@@ -10187,7 +10219,7 @@
 				)
 			)
 		)
-		(symbol "RaspberryPi_Pico_1_1"
+		(symbol "RaspberryPi_Pico_DebugPins_1_1"
 			(pin bidirectional line
 				(at -22.86 22.86 0)
 				(length 3.81)
@@ -10235,7 +10267,7 @@
 				(alternate "~{SPI0_CSn}" bidirectional line)
 			)
 			(pin power_out line
-				(at 0 -38.1 90)
+				(at 22.86 -17.78 180)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -10346,9 +10378,8 @@
 				(alternate "~{SPI0_CSn}" bidirectional line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -20.32 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -10457,9 +10488,8 @@
 				(alternate "~{SPI1_CSn}" bidirectional line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -22.86 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -10568,9 +10598,8 @@
 				(alternate "~{SPI1_CSn}" bidirectional line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -25.4 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -10633,7 +10662,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 22.86 15.24 180)
+				(at 22.86 22.86 180)
 				(length 3.81)
 				(name "GPIO16"
 					(effects
@@ -10656,7 +10685,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 22.86 12.7 180)
+				(at 22.86 20.32 180)
 				(length 3.81)
 				(name "GPIO17"
 					(effects
@@ -10679,9 +10708,8 @@
 				(alternate "~{SPI0_CSn}" bidirectional line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -27.94 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -10698,7 +10726,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 22.86 10.16 180)
+				(at 22.86 17.78 180)
 				(length 3.81)
 				(name "GPIO18"
 					(effects
@@ -10721,7 +10749,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin bidirectional line
-				(at 22.86 7.62 180)
+				(at 22.86 15.24 180)
 				(length 3.81)
 				(name "GPIO19"
 					(effects
@@ -10744,7 +10772,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin bidirectional line
-				(at 22.86 5.08 180)
+				(at 22.86 12.7 180)
 				(length 3.81)
 				(name "GPIO20"
 					(effects
@@ -10768,7 +10796,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 22.86 2.54 180)
+				(at 22.86 10.16 180)
 				(length 3.81)
 				(name "GPIO21"
 					(effects
@@ -10792,9 +10820,8 @@
 				(alternate "~{SPI0_CSn}" bidirectional line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -30.48 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -10811,7 +10838,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 22.86 0 180)
+				(at 22.86 7.62 180)
 				(length 3.81)
 				(name "GPIO22"
 					(effects
@@ -10854,7 +10881,7 @@
 				(alternate "~{RESET}" input line)
 			)
 			(pin bidirectional line
-				(at 22.86 -10.16 180)
+				(at 22.86 -2.54 180)
 				(length 3.81)
 				(name "GPIO26_ADC0"
 					(effects
@@ -10879,7 +10906,7 @@
 				(alternate "USB_VBUS_EN" output line)
 			)
 			(pin bidirectional line
-				(at 22.86 -12.7 180)
+				(at 22.86 -5.08 180)
 				(length 3.81)
 				(name "GPIO27_ADC1"
 					(effects
@@ -10904,7 +10931,7 @@
 				(alternate "USB_OVCUR_DET" input line)
 			)
 			(pin power_out line
-				(at 22.86 -20.32 180)
+				(at 22.86 -12.7 180)
 				(length 3.81)
 				(name "AGND"
 					(effects
@@ -10923,7 +10950,7 @@
 				(alternate "GND" passive line)
 			)
 			(pin bidirectional line
-				(at 22.86 -15.24 180)
+				(at 22.86 -7.62 180)
 				(length 3.81)
 				(name "GPIO28_ADC2"
 					(effects
@@ -10948,7 +10975,7 @@
 				(alternate "USB_VBUS_DET" input line)
 			)
 			(pin power_in line
-				(at 22.86 -5.08 180)
+				(at 22.86 2.54 180)
 				(length 3.81)
 				(name "ADC_VREF"
 					(effects
@@ -10966,7 +10993,7 @@
 				)
 			)
 			(pin power_out line
-				(at -5.08 40.64 270)
+				(at -5.08 36.83 270)
 				(length 3.81)
 				(name "3V3"
 					(effects
@@ -11003,9 +11030,8 @@
 				(alternate "~{3V3_DISABLE}" input line)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 22.86 -33.02 180)
 				(length 3.81)
-				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -11022,7 +11048,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 40.64 270)
+				(at 0 36.83 270)
 				(length 3.81)
 				(name "VSYS"
 					(effects
@@ -11042,7 +11068,7 @@
 				(alternate "VSYS_OUT" power_out line)
 			)
 			(pin power_out line
-				(at 5.08 40.64 270)
+				(at 5.08 36.83 270)
 				(length 3.81)
 				(name "VBUS"
 					(effects
@@ -11059,6 +11085,60 @@
 					)
 				)
 				(alternate "VBUS_HOST" power_in line)
+			)
+			(pin input line
+				(at -22.86 30.48 0)
+				(length 3.81)
+				(name "SWCLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 22.86 -35.56 180)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 27.94 0)
+				(length 3.81)
+				(name "SWDIO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
 			)
 		)
 		(embedded_fonts no)

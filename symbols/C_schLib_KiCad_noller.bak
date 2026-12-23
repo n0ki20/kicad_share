@@ -2157,7 +2157,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "22p_0805"
+	(symbol "22p_50V_0603"
 		(pin_numbers
 			(hide yes)
 		)
@@ -2180,7 +2180,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22p_0805"
+		(property "Value" "22p_50V_0603"
 			(at -5.08 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2192,7 +2192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "C_pcbLib_KiCad_noller:C_0805"
+		(property "Footprint" "C_pcbLib_KiCad_noller:C_0603"
 			(at -0.3048 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2225,7 +2225,7 @@
 				)
 			)
 		)
-		(property "Value_" "22p"
+		(property "Value_" "22p, 50V"
 			(at 3.81 -0.635 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2257,7 +2257,7 @@
 				)
 			)
 		)
-		(symbol "22p_0805_1_1"
+		(symbol "22p_50V_0603_1_1"
 			(polyline
 				(pts
 					(xy -1.524 0.508) (xy 1.524 0.508)
